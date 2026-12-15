@@ -1,0 +1,1 @@
+const aside=document.querySelector('.aside');const note=document.querySelector('#net-note');aside.addEventListener('click',()=>{const open=aside.getAttribute('aria-expanded')==='true';aside.setAttribute('aria-expanded',String(!open));note.hidden=open;});document.querySelector('#year').textContent=new Date().getFullYear();
